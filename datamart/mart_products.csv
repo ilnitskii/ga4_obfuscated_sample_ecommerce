@@ -1,0 +1,660 @@
+item_id,item_name,item_brand,item_variant,item_category,purchase_item_rows,orders,buyers,units_sold,item_revenue_usd,avg_observed_price_usd,revenue_per_unit_usd
+9196605,Google Badge Heavyweight Pullover Black,Google, LG,Apparel,33,33,33,43.0,2055.0,48.18,47.79
+9195140,Google Utility BackPack,Google,Single Option Only,Bags,19,19,16,19.0,1896.0,99.79,99.79
+9195129,Google Zip Hoodie F/C,Google, LG,Apparel,32,32,29,32.0,1644.0,51.38,51.38
+9196604,Google Badge Heavyweight Pullover Black,Google, MD,Apparel,30,30,30,30.0,1476.0,49.2,49.2
+9195128,Google Zip Hoodie F/C,Google, MD,Apparel,23,23,23,28.0,1440.0,50.61,51.43
+9196758,Google Women's Puff Jacket Black,Google, SM,Apparel,15,15,12,15.0,1403.0,93.53,93.53
+9194259,Google Campus Bike,Google,Single Option Only,Accessories,38,38,31,42.0,1400.0,33.26,33.33
+9184915,Google Crewneck Sweatshirt Navy,Google, LG,Uncategorized Items,31,31,28,31.0,1386.0,44.71,44.71
+9195130,Google Zip Hoodie F/C,Google, XL,Apparel,25,25,25,26.0,1332.0,51.36,51.23
+9195709,Google Leather Strap Hat Blue,Google,Single Option Only,Apparel,78,78,77,91.0,1321.0,14.54,14.52
+9195841,Google Perk Thermal Tumbler,Google,Single Option Only,Lifestyle,41,41,39,74.0,1284.0,16.88,17.35
+9195032,Google Camp Mug Ivory,Google,Single Option Only,Drinkware,84,84,80,117.0,1269.0,10.79,10.85
+9199131,Super G Unisex Joggers,Google, LG,Shop by Brand,33,33,33,39.0,1200.0,31.06,30.77
+9195031,Google Thermal Tumbler Navy,Google,Single Option Only,Drinkware,34,34,33,73.0,1165.0,14.59,15.96
+9199130,Super G Unisex Joggers,Google, MD,Shop by Brand,34,34,34,37.0,1135.0,30.82,30.68
+9196765,Google Men's Tech Fleece Grey,Google, MD,Apparel,15,15,13,15.0,1119.0,74.6,74.6
+9184914,Google Crewneck Sweatshirt Navy,Google, MD,Apparel,22,22,20,23.0,1056.0,46.0,45.91
+9196766,Google Men's Tech Fleece Grey,Google, LG,Apparel,14,14,14,14.0,1030.0,73.57,73.57
+9195292,Google Canteen Bottle Black,Google,Single Option Only,Drinkware,34,34,31,50.0,1000.0,20.03,20.0
+9196652,Google Heathered Pom Beanie,Google,Single Option Only,New,57,57,54,78.0,972.0,12.42,12.46
+9190330,Google Crew Socks,Google,Single Option Only,Apparel,57,57,50,69.0,924.0,13.53,13.39
+9185002,Google Large Standard Journal Grey,Google,Single Option Only,Office,27,27,19,62.0,850.0,13.22,13.71
+9196727,Google Woodtop Bottle Black,Google,Single Option Only,New,23,23,22,34.0,846.0,25.3,24.88
+9188203,Google Clear Pen 4-Pack,Google,Single Option Only,Office,75,75,72,267.0,832.0,3.29,3.12
+9196664,Google Sherpa Zip Hoodie Charcoal,Google, LG,Apparel,13,13,11,15.0,825.0,55.0,55.0
+9195197,Google F/C Longsleeve Charcoal,Google, MD,Apparel,29,29,29,33.0,810.0,24.62,24.55
+9195949,Google Crew Combed Cotton Sock,Google,Single Option Only,Apparel,46,46,37,55.0,798.0,14.52,14.51
+9196629,Google Navy Speckled Tee,Google, MD,Apparel,30,30,30,32.0,798.0,25.0,24.94
+9195198,Google F/C Longsleeve Charcoal,Google, LG,Apparel,27,27,27,30.0,774.0,25.56,25.8
+9196759,Google Women's Puff Jacket Black,Google, MD,Apparel,8,8,8,8.0,759.0,94.88,94.88
+9195552,Google Unisex Eco Tee Black,Google, LG,Uncategorized Items,36,36,33,38.0,740.0,19.33,19.47
+9195830,Google Glass Bottle,Google,Single Option Only,Lifestyle,38,38,23,39.0,733.0,18.79,18.79
+9199224,Google Land & Sea Nalgene Water Bottle,Google,Single Option Only,Drinkware,28,28,28,34.0,720.0,21.07,21.18
+9195203,Google F/C Longsleeve Ash,Google, MD,Apparel,28,28,28,29.0,720.0,24.86,24.83
+9196606,Google Badge Heavyweight Pullover Black,Google, XL,Apparel,12,12,12,15.0,716.0,48.0,47.73
+9196616,Google Crewneck Sweatshirt Green,Google, LG,Apparel,16,16,16,16.0,715.0,44.69,44.69
+9199129,Super G Unisex Joggers,Google, SM,Shop by Brand,19,19,19,22.0,685.0,31.47,31.14
+9196647,Google Sherpa Zip Hoodie Navy,Google, MD,Apparel,12,12,12,12.0,674.0,56.17,56.17
+9196753,Google Men's Puff Jacket Black,Google, MD,Apparel,7,7,7,7.0,667.0,95.29,95.29
+9196615,Google Crewneck Sweatshirt Green,Google, MD,Apparel,15,15,15,15.0,660.0,44.0,44.0
+9195712,YouTube Leather Strap Hat Black,YouTube,Single Option Only,Apparel,43,43,39,63.0,657.0,10.65,10.43
+9196653,Google Speckled Beanie Navy,Google,Single Option Only,New,27,27,27,39.0,656.0,17.04,16.82
+9195710,Google Leather Strap Hat Black,Google,Single Option Only,Apparel,38,38,34,45.0,653.0,14.55,14.51
+9195127,Google Zip Hoodie F/C,Google, SM,Apparel,12,12,12,12.0,636.0,53.0,53.0
+9196718,Google Men's Tech Fleece Vest Charcoal,Google, LG,Apparel,7,7,6,9.0,631.0,67.57,70.11
+9199220,Google Land & Sea Cotton Cap,Google,Single Option Only,Apparel,23,23,22,44.0,630.0,15.04,14.32
+9185158,Google Crewneck Sweatshirt Grey,Google, LG,Uncategorized Items,13,13,13,14.0,627.0,44.85,44.79
+9195948,Google Crew Striped Athletic Sock,Google,Single Option Only,Apparel,20,20,18,43.0,613.0,14.6,14.26
+9196631,Google Navy Speckled Tee,Google, XL,Apparel,22,22,22,24.0,600.0,25.09,25.0
+9196614,Google Crewneck Sweatshirt Green,Google, SM,Apparel,13,13,13,13.0,594.0,45.69,45.69
+9195359,Noogler Android Figure,Android,Single Option Only,Accessories,31,31,31,42.0,593.0,14.06,14.12
+9196637,Google Red Speckled Tee,Google, LG,Apparel,17,17,17,23.0,576.0,24.71,25.04
+9184913,Google Crewneck Sweatshirt Navy,Google, SM,Apparel,12,12,12,13.0,572.0,44.0,44.0
+9196630,Google Navy Speckled Tee,Google, LG,Apparel,15,15,15,23.0,570.0,25.2,24.78
+9196648,Google Sherpa Zip Hoodie Navy,Google, LG,Apparel,10,10,10,10.0,564.0,56.4,56.4
+9196869,Google Utensil Set,Google,Single Option Only,New,24,24,23,43.0,561.0,12.63,13.05
+9196863,Google Hemp Tote,Google,Single Option Only,Clearance,18,18,18,41.0,560.0,12.33,13.66
+9195551,Google Unisex Eco Tee Black,Google, MD,Uncategorized Items,27,27,27,30.0,554.0,18.59,18.47
+9195959,Google Large Tote White,Google,Single Option Only,Bags,31,31,31,51.0,550.0,10.68,10.78
+9197718,Google Incognito Zip Pack,Google,Single Option Only,Bags,9,9,9,9.0,549.0,61.0,61.0
+9185157,Google Crewneck Sweatshirt Grey,Google, MD,Clearance,12,12,12,12.0,539.0,44.92,44.92
+9196768,Google Men's Tech Fleece Grey,Google, 2XL,Apparel,7,7,6,7.0,533.0,76.14,76.14
+9195835,Google Campus Bike Corkbase Mug Blue,Google,Single Option Only,Lifestyle,29,29,29,36.0,532.0,14.62,14.78
+9195131,Google Zip Hoodie F/C,Google, 2XL,Apparel,10,10,10,10.0,516.0,51.6,51.6
+9188229,Google 24oz Ring Bottle Blue,Google,Single Option Only,Google,13,13,13,89.0,506.0,6.31,5.69
+9196719,Google Men's Tech Fleece Vest Charcoal,Google, XL,Apparel,6,6,6,7.0,505.0,71.0,72.14
+9196655,Google Raincoat Navy,Google, MD,Apparel,5,5,5,5.0,504.0,100.8,100.8
+9196875,Google KeepCup,Google,Single Option Only,New,14,14,14,17.0,497.0,29.0,29.24
+9197759,Google Incognito Techpack V2,Google,Single Option Only,Bags,7,7,5,7.0,490.0,70.0,70.0
+9190334,YouTube Crew Socks,YouTube,Single Option Only,Apparel,26,26,25,36.0,488.0,13.81,13.56
+9195196,Google F/C Longsleeve Charcoal,Google, SM,Apparel,15,15,15,18.0,474.0,26.4,26.33
+9197457,Google Super G Tumbler (Blue Lid),Google,Single Option Only,Lifestyle,20,20,17,20.0,458.0,22.9,22.9
+9196717,Google Men's Tech Fleece Vest Charcoal,Google, MD,Apparel,7,7,7,7.0,457.0,65.29,65.29
+9195199,Google F/C Longsleeve Charcoal,Google, XL,Apparel,16,16,16,18.0,450.0,25.13,25.0
+9196676,Google Speckled Beanie Grey,Google,Single Option Only,New,24,24,23,27.0,448.0,16.5,16.59
+9195961,Google Campus Bike Mini Backpack,Google,Single Option Only,Lifestyle,5,5,5,14.0,448.0,32.0,32.0
+9180865,Google Metallic Notebook Set,Google,Single Option Only,Office,33,33,30,80.0,446.0,5.36,5.58
+9196649,Google Sherpa Zip Hoodie Navy,Google, XL,Apparel,8,8,8,8.0,440.0,55.0,55.0
+9196665,Google Sherpa Zip Hoodie Charcoal,Google, XL,Apparel,8,8,8,8.0,440.0,55.0,55.0
+9195971,Google Chrome Dinosaur Collectible,Google,Single Option Only,Accessories,12,12,12,17.0,438.0,26.5,25.76
+9196733,Google Cotopaxi Shell,Google, MD,Apparel,11,11,10,11.0,428.0,38.91,38.91
+9196734,Google Cotopaxi Shell,Google, LG,Apparel,10,10,9,11.0,418.0,38.0,38.0
+9196628,Google Navy Speckled Tee,Google, SM,Apparel,16,16,14,17.0,414.0,24.38,24.35
+9188210,Google Mesh Bag Red,Google,Single Option Only,Bags,7,7,7,84.0,409.0,5.43,4.87
+9195962,Essential Canvas Tote,Google,Single Option Only,New,11,11,11,16.0,409.0,25.64,25.56
+9200199,Google Bear Baby Blanket Beige,Google,Single Option Only,Shop by Brand,12,12,12,21.0,400.0,19.0,19.05
+9196623,Google Heather Green Speckled Tee,Google, LG,Apparel,18,18,18,18.0,396.0,22.0,22.0
+9196603,Google Badge Heavyweight Pullover Black,Google, SM,Apparel,8,8,8,8.0,392.0,49.0,49.0
+9196754,Google Men's Puff Jacket Black,Google, LG,Apparel,4,4,4,4.0,391.0,97.75,97.75
+9195204,Google F/C Longsleeve Ash,Google, LG,Apparel,15,15,14,15.0,384.0,25.6,25.6
+9199127,Google Blue Stojo Cup,Google,Single Option Only,Shop by Brand,15,15,10,18.0,380.0,21.33,21.11
+9184981,Google Small Standard Journal Navy,Google,Single Option Only,Lifestyle,42,42,34,67.0,377.0,5.43,5.63
+9196862,Google Black Cork Journal,Google,Single Option Only,New,28,28,20,38.0,377.0,10.14,9.92
+9194987,Google Women's Grid Zip-Up,Google, SM,Apparel,7,7,7,7.0,376.0,53.71,53.71
+9194988,Google Women's Grid Zip-Up,Google, MD,Apparel,7,7,7,7.0,376.0,53.71,53.71
+9195825,YouTube Standards Zip Hoodie Black,YouTube, MD,Apparel,7,7,7,7.0,372.0,53.14,53.14
+9196666,Google Sherpa Zip Hoodie Charcoal,Google, 2XL,Apparel,6,6,6,6.0,372.0,62.0,62.0
+9196772,Google Women's Tech Fleece Grey,Google, LG,Apparel,5,5,5,5.0,355.0,71.0,71.0
+9196788,Google Mural Socks,Google,Single Option Only,New,25,25,22,28.0,345.0,12.36,12.32
+9196757,Google Men's Puff Jacket Black,Google, 3XL,Apparel,3,3,2,3.0,345.0,115.0,115.0
+9196738,Google Cork Base Tumbler,Google,Single Option Only,New,13,13,13,15.0,344.0,22.92,22.93
+9188192,YouTube Twill Sandwich Cap Black,YouTube,Single Option Only,Apparel,27,27,26,30.0,341.0,11.33,11.37
+9196663,Google Sherpa Zip Hoodie Charcoal,Google, MD,Apparel,4,4,4,6.0,330.0,55.0,55.0
+9196646,Google Sherpa Zip Hoodie Navy,Google, SM,Apparel,6,6,6,6.0,330.0,55.0,55.0
+9196624,Google Heather Green Speckled Tee,Google, XL,Apparel,15,15,15,15.0,326.0,21.73,21.73
+9196950,Google NYC Campus Mug,Google,Single Option Only,Campus Collection,36,36,36,47.0,324.0,7.11,6.89
+9196706,Google Cup Cap Tumbler Grey,Google,Single Option Only,New,9,9,9,13.0,324.0,25.33,24.92
+9195918,Google Summer19 Crew Grey,Google, LG,Apparel,9,9,9,9.0,323.0,35.89,35.89
+9196967,Google NYC Campus Zip Hoodie,Google, LG,Campus Collection,8,8,7,9.0,323.0,35.38,35.89
+9196850,Android Iconic Crewneck Sweatshirt,Android, LG,Apparel,6,6,6,7.0,319.0,45.83,45.57
+9196383,Google Mural Bottle,Google,Single Option Only,Drinkware,11,11,11,16.0,315.0,19.45,19.69
+9195735,Google Campus Bike Eco Tee Navy,Google, XL,Apparel,14,14,14,15.0,315.0,21.07,21.0
+9196617,Google Crewneck Sweatshirt Green,Google, XL,Apparel,6,6,6,6.0,308.0,51.33,51.33
+9195550,Google Unisex Eco Tee Black,Google, SM,Uncategorized Items,16,16,16,16.0,304.0,19.0,19.0
+9196764,Google Men's Tech Fleece Grey,Google, SM,Apparel,4,4,4,4.0,302.0,75.5,75.5
+9188315,Google Magnet,Google,Single Option Only,Accessories,30,30,30,46.0,301.0,6.47,6.54
+9195265,Google Incognito Flap Pack,Google,Single Option Only,Bags,5,5,5,5.0,300.0,60.0,60.0
+9199132,Super G Unisex Joggers,Google, XL,Shop by Brand,9,9,9,10.0,299.0,30.0,29.9
+9196756,Google Men's Puff Jacket Black,Google, 2XL,Apparel,3,3,3,3.0,299.0,99.67,99.67
+9196274,YouTube Transmission Journal Red,YouTube,Single Option Only,Office,10,10,10,22.0,296.0,14.2,13.45
+9195741,Google Dino Game Tee,Google, LG,Apparel,9,9,9,9.0,296.0,32.89,32.89
+9197951,Google Sunnyvale Campus Mug,Google,Single Option Only,Campus Collection,36,36,36,41.0,292.0,7.17,7.12
+9197456,Google Super G Tumbler (Red Lid),"",Single Option Only,Lifestyle,13,13,13,13.0,292.0,22.46,22.46
+9199133,Super G Unisex Joggers,Google, 2XL,Shop by Brand,8,8,8,9.0,290.0,32.63,32.22
+9196849,Android Iconic Crewneck Sweatshirt,Android, MD,Apparel,6,6,6,6.0,286.0,47.67,47.67
+9196767,Google Men's Tech Fleece Grey,Google, XL,Apparel,3,3,3,4.0,284.0,71.0,71.0
+9195248,Google Toddler FC Zip Hoodie,Google, SM,Apparel,10,10,10,10.0,280.0,28.0,28.0
+9195742,Google Dino Game Tee,Google, XL,Apparel,7,7,7,8.0,280.0,35.43,35.0
+9184917,Google Crewneck Sweatshirt Navy,Google, 2XL,Uncategorized Items,5,5,5,6.0,275.0,46.2,45.83
+9195831,Google Campus Bike Bottle,Google,Single Option Only,Lifestyle,11,11,9,12.0,274.0,22.45,22.83
+9196812,Android Pocket Tee Navy,Android, MD,Apparel,10,10,10,10.0,272.0,27.2,27.2
+9198825,Mural Food Container,"",Single Option Only,Lifestyle,8,8,8,8.0,272.0,34.0,34.0
+9195840,YouTube Play Mug,YouTube,Single Option Only,Lifestyle,21,21,19,25.0,269.0,10.71,10.76
+9188191,YouTube 25 oz Gear Cap Bottle Black,YouTube,Single Option Only,Drinkware,12,12,10,12.0,269.0,22.42,22.42
+9196732,Google Cotopaxi Shell,Google, SM,Apparel,5,5,5,7.0,266.0,38.0,38.0
+9196735,Google Cotopaxi Shell,Google, XL,Apparel,7,7,6,7.0,266.0,38.0,38.0
+9196618,Google Crewneck Sweatshirt Green,Google, 2XL,Apparel,5,5,5,6.0,264.0,44.0,44.0
+9195132,Google Zip Hoodie F/C,Google, 3XL,Apparel,5,5,5,5.0,264.0,52.8,52.8
+9188189,Google 16 oz Tumbler Blue,Google,Single Option Only,Drinkware,12,12,8,22.0,262.0,11.0,11.91
+9184988,Google Emoji Sticker Pack,Google,Single Option Only,Accessories,22,22,22,56.0,258.0,4.36,4.61
+9196744,Google Men's Softshell Moss,Google, 2XL,Apparel,3,3,3,3.0,257.0,85.67,85.67
+9188208,Google Packable Bag Black,Google,Single Option Only,Bags,14,14,14,15.0,256.0,17.14,17.07
+9195267,Google Incognito Messenger Bag,Google,Single Option Only,Bags,4,4,4,4.0,255.0,63.75,63.75
+9180819,Google Laptop and Cell Phone Stickers,Google,Single Option Only,Google,48,48,48,104.0,252.0,2.25,2.42
+9185146,Google Mens Microfleece Jacket Black,Google, 2XL,Uncategorized Items,6,6,6,6.0,252.0,42.0,42.0
+9195126,Google Zip Hoodie F/C,Google, XS,Apparel,5,5,5,5.0,252.0,50.4,50.4
+9196777,Google Sherpa Vest Black,Google, MD,Apparel,4,4,4,4.0,252.0,63.0,63.0
+9196800,Android Iconic Mug Gray,Android,Single Option Only,New,11,11,11,17.0,251.0,14.55,14.76
+9196770,Google Women's Tech Fleece Grey,Google, SM,Apparel,3,3,3,3.0,249.0,83.0,83.0
+9196785,Google Keychain,Google,Single Option Only,New,24,24,24,38.0,246.0,6.5,6.47
+9195202,Google F/C Longsleeve Ash,Google, SM,Apparel,9,9,9,10.0,246.0,24.67,24.6
+9195792,YouTube Icon Tee Charcoal,YouTube, MD,Apparel,12,12,12,12.0,244.0,20.33,20.33
+9199084,Google Land & Sea Journal Set,Google,Single Option Only,Google,15,15,15,19.0,243.0,12.6,12.79
+9196854,Android Iconic Hat Green,Android,Single Option Only,"",16,16,16,17.0,242.0,14.31,14.24
+9196658,Google Raincoat Navy,Google, 2XL,Apparel,2,2,2,2.0,240.0,120.0,120.0
+9197569,Google PNW Campus Mug,Google,Single Option Only,Campus Collection,15,15,15,33.0,233.0,7.33,7.06
+9196966,Google NYC Campus Zip Hoodie,Google, MD,Campus Collection,7,7,7,7.0,233.0,33.29,33.29
+9188227,Google Flat Front Bag Grey,Google,Single Option Only,Bags,8,8,8,9.0,228.0,25.5,25.33
+9180823,Google Mini Kick Ball,Google,Single Option Only,Fun,26,26,26,134.0,227.0,2.0,1.69
+9200314,Google Camp Mug Gray,Google,Single Option Only,Shop by Brand,15,15,15,21.0,224.0,10.6,10.67
+9195250,Google Toddler FC Zip Hoodie,Google, LG,Apparel,8,8,8,8.0,224.0,28.0,28.0
+9195249,Google Toddler FC Zip Hoodie,Google, MD,Apparel,8,8,8,8.0,224.0,28.0,28.0
+9195205,Google F/C Longsleeve Ash,Google, XL,Apparel,9,9,9,9.0,222.0,24.67,24.67
+9195799,YouTube Icon Tee Grey,YouTube, MD,Apparel,12,12,11,12.0,220.0,18.33,18.33
+9196848,Android Iconic Crewneck Sweatshirt,Android, SM,Apparel,5,5,5,5.0,220.0,44.0,44.0
+9195945,Google Campus Bike Tote Navy,Google,Single Option Only,Bags,15,15,15,24.0,218.0,9.27,9.08
+9199082,Google Land & Sea Tote Bag,Google,Single Option Only,Bags,10,10,10,13.0,216.0,16.8,16.62
+9198448,Daddy Works at Google Book,"",Single Option Only,Small Goods,13,13,13,13.0,216.0,16.62,16.62
+9197568,Google PNW Campus Bottle,Google,Single Option Only,Campus Collection,2,2,2,19.0,213.0,11.0,11.21
+9196771,Google Women's Tech Fleece Grey,Google, MD,Apparel,3,3,3,3.0,213.0,71.0,71.0
+9196671,Google Infant Hero Onesie Grey,Google, 18/24 MONTHS,Apparel,13,13,10,15.0,210.0,14.0,14.0
+9196755,Google Men's Puff Jacket Black,Google, XL,Apparel,2,2,2,2.0,207.0,103.5,103.5
+9188197,Google See-No Hear-No Set,Google,Single Option Only,Electronics Accessories,18,18,12,20.0,206.0,10.44,10.3
+9195247,Google Infant Charcoal Onesie,Google, 18/24 MONTHS,Apparel,9,9,9,9.0,205.0,22.78,22.78
+9196775,Google Sherpa Vest Black,Google, XS,Apparel,3,3,3,3.0,205.0,68.33,68.33
+9196716,Google Men's Tech Fleece Vest Charcoal,Google, SM,Apparel,3,3,3,3.0,205.0,68.33,68.33
+9196720,Google Men's Tech Fleece Vest Charcoal,Google, 2XL,Apparel,3,3,3,3.0,205.0,68.33,68.33
+9196636,Google Red Speckled Tee,Google, MD,Apparel,8,8,8,8.0,204.0,25.5,25.5
+9197423,Google SF Campus Tote,Google,Single Option Only,Campus Collection,16,16,16,31.0,198.0,6.38,6.39
+9195912,Womens Google Striped LS,Google, MD,Apparel,11,11,11,12.0,196.0,16.36,16.33
+9195881,Unisex Google Pocket Tee Grey,Google, LG,Apparel,11,11,11,11.0,196.0,17.82,17.82
+9195227,Google Youth FC Tee Charcoal,Google, LG,Apparel,6,6,6,9.0,195.0,21.67,21.67
+9196390,Supernatural Paper Tote,Google,Single Option Only,Bags,8,8,5,8.0,194.0,24.25,24.25
+9196965,Google NYC Campus Zip Hoodie,Google, SM,Campus Collection,5,5,5,6.0,193.0,32.0,32.17
+9195553,Google Unisex Eco Tee Black,Google, XL,Uncategorized Items,10,10,10,10.0,192.0,19.2,19.2
+9197980,Google Mountain View Campus Zip Hoodie,Google, MD,Campus Collection,6,6,3,6.0,192.0,32.0,32.0
+9195964,Google Seaport Tote,Google,Single Option Only,New,4,4,4,4.0,192.0,48.0,48.0
+9196656,Google Raincoat Navy,Google, LG,Apparel,2,2,2,2.0,192.0,96.0,96.0
+9196381,Google Mural Notebook,Google,Single Option Only,Office,7,7,7,13.0,191.0,15.0,14.69
+9197963,Google Sunnyvale Campus Unisex Tee,Google, MD,"",13,13,13,13.0,190.0,14.62,14.62
+9196901,"#IamRemarkable Water Bottle","#IamRemarkable",Single Option Only,Drinkware,13,13,5,15.0,189.0,12.46,12.6
+9195928,Google Premium Sunglasses,Google,Single Option Only,Accessories,12,12,12,16.0,188.0,11.75,11.75
+9196724,Google Women's Tech Fleece Vest Charcoal,Google, LG,Apparel,4,4,4,4.0,187.0,46.75,46.75
+9185156,Google Crewneck Sweatshirt Grey,Google, SM,Uncategorized Items,4,4,4,4.0,187.0,46.75,46.75
+9196722,Google Women's Tech Fleece Vest Charcoal,Google, SM,Apparel,4,4,4,4.0,187.0,46.75,46.75
+9184916,Google Crewneck Sweatshirt Navy,Google, XL,Uncategorized Items,4,4,4,4.0,187.0,46.75,46.75
+9196951,Google NYC Campus Bottle,Google,Single Option Only,Campus Collection,12,12,12,16.0,186.0,11.75,11.63
+9195195,Google F/C Longsleeve Charcoal,Google, XS,Apparel,7,7,7,7.0,186.0,26.57,26.57
+9195246,Google Infant Charcoal Onesie,Google, 12/18 MONTHS,Apparel,8,8,8,9.0,185.0,20.63,20.56
+9197004,Google Austin Campus Mug,Google,Single Option Only,Campus Collection,22,22,22,26.0,184.0,7.14,7.08
+9196608,Google Badge Heavyweight Pullover Black,Google, 3XL,Apparel,4,4,4,4.0,184.0,46.0,46.0
+9196602,Google Badge Heavyweight Pullover Black,Google, XS,Apparel,4,4,4,4.0,184.0,46.0,46.0
+9196760,Google Women's Puff Jacket Black,Google, LG,Apparel,2,2,2,2.0,184.0,92.0,92.0
+9195966,Google Clear Framed Yellow Shades,Google,Single Option Only,Accessories,19,19,19,55.0,182.0,3.32,3.31
+9195244,Google Infant Charcoal Onesie,Google, 3/6 MONTHS,Apparel,8,8,8,9.0,180.0,20.0,20.0
+9185152,Google Women's Microfleece Jacket Black,Google, XL,Uncategorized Items,3,3,3,3.0,180.0,60.0,60.0
+9196830,Android Pocket Onesie Navy,Android, 6/12 MONTHS,Apparel,9,9,9,9.0,178.0,19.78,19.78
+9196851,Android Iconic Crewneck Sweatshirt,Android, XL,"",3,3,3,4.0,176.0,44.0,44.0
+9188201,Google Pen White,Google,Single Option Only,Office,30,30,30,113.0,175.0,1.4,1.55
+9197810,Supernatural Paper Backpack,Google,Single Option Only,Bags,3,3,1,3.0,174.0,58.0,58.0
+9196728,Android Iconic Socks,Android,Single Option Only,New,7,7,7,12.0,172.0,14.86,14.33
+9197413,Google SF Campus Zip Hoodie,Google, MD,Clearance,5,5,5,5.0,169.0,33.8,33.8
+9197719,Google Incognito Laptop Organizer,Google,Single Option Only,Bags,3,3,3,3.0,168.0,56.0,56.0
+9188233,Google Phone Stand Bamboo,Google,Single Option Only,Accessories,31,31,20,40.0,166.0,4.13,4.15
+9180825,Google Sunglasses,Google, BLUE,Uncategorized Items,24,24,23,51.0,165.0,3.25,3.24
+9195549,Google Unisex Eco Tee Black,Google, XS,Uncategorized Items,8,8,8,9.0,165.0,18.5,18.33
+9195245,Google Infant Charcoal Onesie,Google, 6/12 MONTHS,"",8,8,8,8.0,165.0,20.63,20.63
+9196662,Google Sherpa Zip Hoodie Charcoal,Google, SM,Apparel,3,3,3,3.0,165.0,55.0,55.0
+9196661,Google Sherpa Zip Hoodie Charcoal,Google, XS,Apparel,3,3,3,3.0,165.0,55.0,55.0
+9195911,Womens Google Striped LS,Google, SM,Apparel,10,10,10,10.0,164.0,16.4,16.4
+9195231,Google Youth FC Longsleeve Charcoal,Google, LG,Apparel,6,6,6,6.0,162.0,27.0,27.0
+9196783,YouTube Iconic Play Pin,YouTube,Single Option Only,New,9,9,9,23.0,161.0,7.11,7.0
+9196993,Google Chicago Campus Zip Hoodie,Google, MD,Campus Collection,4,4,4,5.0,161.0,32.0,32.2
+9195738,Google Dino Game Tee,Google, XS,Apparel,4,4,4,5.0,160.0,32.0,32.0
+9195939,Google Campus Bike Grid Task Pad,Google,Single Option Only,Office,7,7,7,15.0,157.0,10.43,10.47
+9180827,Google Sunglasses,Google, RED,Uncategorized Items,19,19,18,48.0,154.0,3.26,3.21
+9188209,Google Mesh Bag Blue,Google,Single Option Only,Bags,13,13,13,30.0,154.0,5.31,5.13
+9185010,Google Bot,Google,Single Option Only,Accessories,17,17,17,18.0,152.0,8.47,8.44
+9197426,Google SF Campus Bottle,Google,Single Option Only,Campus Collection,13,13,13,13.0,152.0,11.69,11.69
+9195946,Google Campus Bike Carry Pouch,Google,Single Option Only,Bags,12,12,12,23.0,151.0,6.5,6.57
+9196855,Android Iconic Hat White,Android,Single Option Only,New,6,6,6,11.0,151.0,14.0,13.73
+9195736,Google Campus Bike Eco Tee Navy,Google, 2XL,Apparel,6,6,6,7.0,150.0,21.67,21.43
+9195200,Google F/C Longsleeve Charcoal,Google, 2XL,Apparel,6,6,6,6.0,150.0,25.0,25.0
+9194986,Google Women's Grid Zip-Up,Google, XS,Apparel,3,3,3,3.0,150.0,50.0,50.0
+9197939,Google Decal,Google,Single Option Only,Stationery,45,45,45,221.0,148.0,1.0,0.67
+9197370,Google Infant Hero Tee Olive,Google, 3/6 MONTHS,Apparel,10,10,10,10.0,148.0,14.8,14.8
+9195295,Android Techie 3D Framed Art,Android,Single Option Only,Accessories,9,9,9,9.0,148.0,16.44,16.44
+9196968,Google NYC Campus Zip Hoodie,Google, XL,Campus Collection,4,4,4,4.0,146.0,36.5,36.5
+9188310,Android SM S/F18 Sticker Sheet,Android,Single Option Only,Accessories,36,36,36,79.0,144.0,2.0,1.82
+9195938,Google Confetti Slim Task Pad,Google,Single Option Only,Office,20,20,14,41.0,144.0,3.1,3.51
+9197380,Google LA Campus Unisex Tee,Google, LG,Clearance,9,9,8,10.0,144.0,14.44,14.4
+9195230,Google Youth FC Longsleeve Charcoal,Google, MD,Apparel,6,6,6,6.0,144.0,24.0,24.0
+9196275,Google Soft Modal Scarf,Google,Single Option Only,Apparel,4,4,4,4.0,144.0,36.0,36.0
+9196829,Android Pocket Onesie Navy,Android, 3/6 MONTHS,Apparel,7,7,7,8.0,143.0,18.0,17.88
+9196699,Google Youth Hero Tee Maroon,Google, LG,Apparel,7,7,7,7.0,143.0,20.43,20.43
+9196723,Google Women's Tech Fleece Vest Charcoal,Google, MD,Apparel,3,3,3,3.0,143.0,47.67,47.67
+9196977,Google Chicago Campus Mug,Google,Single Option Only,Campus Collection,16,16,16,20.0,140.0,7.06,7.0
+9196922,Google Cambridge Campus Mug,Google,Single Option Only,Campus Collection,16,16,16,19.0,140.0,7.25,7.37
+9180826,Google Sunglasses,Google, GREEN,Uncategorized Items,16,16,15,42.0,139.0,3.31,3.31
+9197005,Google Austin Campus Bottle,Google,Single Option Only,Campus Collection,7,7,7,12.0,139.0,11.43,11.58
+9196801,Android Iconic Glass Bottle Green,Android,Single Option Only,Clearance,8,8,8,10.0,139.0,14.0,13.9
+9188221,Google Utility Bag Grey,Google,Single Option Only,Bags,18,18,18,22.0,138.0,6.28,6.27
+9197978,Google Mountain View Campus Zip Hoodie,Google, XS,Campus Collection,4,4,3,4.0,137.0,34.25,34.25
+9197981,Google Mountain View Campus Zip Hoodie,Google, LG,Campus Collection,4,4,4,4.0,137.0,34.25,34.25
+9195739,Google Dino Game Tee,Google, SM,Apparel,4,4,4,4.0,136.0,34.0,34.0
+9195968,Google Clear Framed Gray Shades,Google,Single Option Only,Accessories,18,18,18,41.0,131.0,3.39,3.2
+9184979,Android Large Trace Journal Black,Android,Single Option Only,Notebooks & Journals,16,16,16,20.0,131.0,6.38,6.55
+9196864,Google Cork Pencil Pouch,Google,Single Option Only,New,13,13,11,18.0,131.0,7.08,7.28
+9196737,Google Felt Refillable Journal,Google,Single Option Only,Clearance,7,7,7,8.0,131.0,16.57,16.38
+9197400,Google LA Campus Mug,Google,Single Option Only,Campus Collection,14,14,14,18.0,128.0,7.14,7.11
+9197989,Google Sunnyvale Campus Zip Hoodie,Google, XL,Campus Collection,4,4,4,4.0,128.0,32.0,32.0
+9197987,Google Sunnyvale Campus Zip Hoodie,Google, MD,Campus Collection,4,4,4,4.0,128.0,32.0,32.0
+9197354,Google Boulder Campus Zip Hoodie,Google, MD,Clearance,4,4,3,4.0,128.0,32.0,32.0
+9196380,Google Mural Sticky Note Pad,Google,Single Option Only,Office,11,11,11,11.0,127.0,11.55,11.55
+9199737,Super G Unisex Joggers,Google, XS,Apparel,4,4,4,4.0,127.0,31.75,31.75
+9196978,Google Chicago Campus Bottle,Google,Single Option Only,Campus Collection,4,4,4,11.0,126.0,11.75,11.45
+9196779,Google Sherpa Vest Black,Google, XL,Apparel,2,2,2,2.0,126.0,63.0,63.0
+9196831,Android Pocket Onesie Navy,Android, 12/18 MONTHS,Apparel,6,6,6,7.0,125.0,18.0,17.86
+9195226,Google Youth FC Tee Charcoal,Google, MD,Apparel,6,6,6,6.0,125.0,20.83,20.83
+9196912,"#IamRemarkable Ladies T-Shirt","#IamRemarkable", MD,Apparel,12,12,11,12.0,124.0,10.33,10.33
+9196729,Google LoveHandle Black,Google,Single Option Only,New,11,11,11,15.0,122.0,8.18,8.13
+9196870,Google Sustainable Pencil Pouch,Google,Single Option Only,Clearance,11,11,11,14.0,120.0,8.73,8.57
+9196657,Google Raincoat Navy,Google, XL,Apparel,1,1,1,1.0,120.0,120.0,120.0
+9196237,Android Puzzlebot v2,"",Single Option Only,Accessories,8,8,4,8.0,119.0,14.88,14.88
+9196786,Google Lapel Pin,Google,Single Option Only,New,16,16,16,18.0,118.0,6.5,6.56
+9195791,YouTube Icon Tee Charcoal,YouTube, SM,Apparel,6,6,6,6.0,116.0,19.33,19.33
+9194989,Google Women's Grid Zip-Up,Google, LG,Apparel,2,2,2,2.0,113.0,56.5,56.5
+9195294,Snowflake Android Cardboard Sculpture,Android,Single Option Only,Accessories,11,11,11,13.0,112.0,8.73,8.62
+9195296,Android Super Hero 3D Framed Art,Android,Single Option Only,Accessories,7,7,7,7.0,112.0,16.0,16.0
+9196650,Google Sherpa Zip Hoodie Navy,Google, 2XL,Apparel,2,2,2,2.0,110.0,55.0,55.0
+9196645,Google Sherpa Zip Hoodie Navy,Google, XS,Apparel,2,2,2,2.0,110.0,55.0,55.0
+9184850,Google Tee Yellow,Google, XS,Clearance,11,11,10,12.0,108.0,9.0,9.0
+9197953,Google Sunnyvale Campus Bottle,Google,Single Option Only,Campus Collection,8,8,8,9.0,108.0,12.13,12.0
+9197586,Google Seattle Campus Mug,Google,Single Option Only,Campus Collection,12,12,11,14.0,105.0,7.25,7.5
+9195237,Google Toddler FC Tee Charcoal,Google, 3T,Apparel,3,3,3,5.0,105.0,21.67,21.0
+9197707,Google PNW Campus Zip Hoodie,Google, LG,Clearance,3,3,3,3.0,105.0,35.0,35.0
+9198447,Mommy Works at Google Book,"",Single Option Only,Small Goods,6,6,6,6.0,104.0,17.33,17.33
+9195913,Womens Google Striped LS,Google, LG,Apparel,6,6,6,6.0,104.0,17.33,17.33
+9196895,Google Cork Passport Holder,Google,Single Option Only,Accessories,6,6,6,6.0,104.0,17.33,17.33
+9197381,Google LA Campus Unisex Tee,Google, XL,Clearance,5,5,5,7.0,102.0,14.8,14.57
+9195206,Google F/C Longsleeve Ash,Google, 2XL,Apparel,4,4,4,4.0,102.0,25.5,25.5
+9195548,Android Buoy Bottle,Android,Single Option Only,Drinkware,16,16,16,22.0,100.0,4.5,4.55
+9195225,Google Youth FC Tee Charcoal,Google, SM,Apparel,4,4,4,5.0,100.0,20.0,20.0
+9181149,Gift Card - $25.00,"",Single Option Only,"",1,1,1,4.0,100.0,25.0,25.0
+9197994,YouTube Jotter Task Pad,YouTube,Single Option Only,Shop by Brand,16,16,16,38.0,99.0,2.38,2.61
+9196726,Google Women's Tech Fleece Vest Charcoal,Google, 2XL,Apparel,2,2,2,2.0,99.0,49.5,49.5
+9196745,Google Men's Softshell Moss,Google, 3XL,Apparel,1,1,1,1.0,99.0,99.0,99.0
+9196907,"#IamRemarkable Unisex T-Shirt","#IamRemarkable", MD,Apparel,7,7,7,10.0,98.0,10.0,9.8
+9195555,Google Unisex Eco Tee Black,Google, 3XL,Uncategorized Items,5,5,5,5.0,98.0,19.6,19.6
+9195011,Google Men's Discovery Lt. Rain Shell,"", 3XL,Uncategorized Items,2,2,2,2.0,98.0,49.0,49.0
+9195794,YouTube Icon Tee Charcoal,YouTube, XL,Apparel,3,3,3,5.0,97.0,20.67,19.4
+9196428,Stan and Friends Tee Green,Google, LG,Apparel,6,6,6,6.0,96.0,16.0,16.0
+9196638,Google Red Speckled Tee,Google, XL,"",3,3,3,4.0,96.0,24.0,24.0
+9197988,Google Sunnyvale Campus Zip Hoodie,Google, LG,Campus Collection,3,3,3,3.0,96.0,32.0,32.0
+9196939,Google Cambridge Campus Zip Hoodie,Google, LG,Campus Collection,3,3,3,3.0,96.0,32.0,32.0
+9195740,Google Dino Game Tee,Google, MD,Apparel,2,2,2,3.0,96.0,32.0,32.0
+9197356,Google Boulder Campus Zip Hoodie,Google, XL,Clearance,3,3,3,3.0,96.0,32.0,32.0
+9197368,Google Boulder Campus Mug,Google,Single Option Only,Campus Collection,11,11,11,13.0,94.0,7.18,7.23
+9196285,Google Women's Pride Eco-Tee Black,Google, LG,Apparel,6,6,6,7.0,94.0,13.5,13.43
+9196866,Google ApPeel Journal Red,Google,Single Option Only,New,6,6,6,6.0,94.0,15.67,15.67
+9195076,Google Tee F/C Black,Google, 3XL,Uncategorized Items,5,5,5,6.0,94.0,16.2,15.67
+9196621,Google Heather Green Speckled Tee,Google, SM,Apparel,5,5,5,5.0,92.0,18.4,18.4
+9196607,Google Badge Heavyweight Pullover Black,Google, 2XL,Apparel,2,2,2,2.0,92.0,46.0,46.0
+9196761,Google Women's Puff Jacket Black,Google, XL,Apparel,1,1,1,1.0,92.0,92.0,92.0
+9196762,Google Women's Puff Jacket Black,Google, 2XL,Apparel,1,1,1,1.0,92.0,92.0,92.0
+9196752,Google Men's Puff Jacket Black,Google, SM,Apparel,1,1,1,1.0,92.0,92.0,92.0
+9196769,Google Men's Tech Fleece Grey,Google, 3XL,Apparel,1,1,1,1.0,89.0,89.0,89.0
+9180818,Keyboard DOT Sticker,Google,Single Option Only,Office,28,28,20,50.0,88.0,2.0,1.76
+9197405,Google SF Campus Unisex Tee,Google, SM,Clearance,6,6,6,6.0,88.0,14.67,14.67
+9196408,Android Garden Tee Orange,Android, XL,Apparel,5,5,5,5.0,88.0,17.6,17.6
+9185155,Google Crewneck Sweatshirt Grey,Google, XS,Uncategorized Items,2,2,2,2.0,88.0,44.0,44.0
+9196853,Android Iconic Crewneck Sweatshirt,Android, 3XL,Apparel,2,2,2,2.0,88.0,44.0,44.0
+9185159,Google Crewneck Sweatshirt Grey,Google, XL,Uncategorized Items,2,2,2,2.0,88.0,44.0,44.0
+9199122,Google Land & Sea French Terry Sweatshirt,Google, XL,Shop by Brand,2,2,2,2.0,88.0,44.0,44.0
+9196894,Google Cork Card Holder,Google,Single Option Only,Accessories,6,6,6,6.0,86.0,14.33,14.33
+9196695,Google Youth Hero Tee Grey,Google, LG,Apparel,4,4,4,4.0,86.0,21.5,21.5
+9196841,Android Pocket Youth Tee Navy,Android, LG,Apparel,3,3,3,4.0,85.0,21.67,21.25
+9190336,YouTube Small Sticker Sheet,YouTube,Single Option Only,Accessories,10,10,10,33.0,84.0,2.1,2.55
+9195967,Google Clear Framed Blue Shades,Google,Single Option Only,Accessories,18,18,17,26.0,84.0,3.39,3.23
+9196857,Android Iconic Beanie,Android,Single Option Only,New,7,7,7,10.0,84.0,8.57,8.4
+9197419,Google SF Campus Ladies Tee,Google, MD,Clearance,5,5,5,6.0,84.0,14.0,14.0
+9196429,Stan and Friends Tee Green,Google, XL,Apparel,6,6,6,6.0,84.0,14.0,14.0
+9184749,Android Large Removable Sticker Sheet,Android,Single Option Only,Accessories,17,17,17,47.0,83.0,2.0,1.77
+9196806,Android Pocket Tee Green,Android, LG,Apparel,3,3,3,3.0,81.0,27.0,27.0
+9196813,Android Pocket Tee Navy,Android, LG,Apparel,3,3,3,3.0,81.0,27.0,27.0
+9195883,Unisex Google Pocket Tee Grey,Google, 2XL,Apparel,5,5,5,5.0,80.0,16.0,16.0
+9196747,Google Women's Softshell Moss,Google, MD,Apparel,1,1,1,1.0,79.0,79.0,79.0
+9196743,Google Men's Softshell Moss,Google, XL,Apparel,1,1,1,1.0,79.0,79.0,79.0
+9196635,Google Red Speckled Tee,Google, SM,Apparel,3,3,3,3.0,78.0,26.0,26.0
+9195201,Google F/C Longsleeve Ash,Google, XS,Apparel,3,3,3,3.0,78.0,26.0,26.0
+9196823,Android Pocket Toddler Tee Navy,Android, 4T,Apparel,4,4,4,4.0,77.0,19.25,19.25
+9196858,Google Recycled Writing Set,Google,Single Option Only,Clearance,15,15,15,23.0,76.0,3.2,3.3
+9196268,Google Large White Gift Bag 5/PK,Google,Single Option Only,New,6,6,6,7.0,76.0,10.67,10.86
+9196832,Android Pocket Onesie Navy,Android, 18/24 MONTHS,Apparel,4,4,4,4.0,76.0,19.0,19.0
+9197720,Google Incognito Dopp Kit V2,Google,Single Option Only,Bags,2,2,2,2.0,76.0,38.0,38.0
+9196731,Google Cotopaxi Shell,Google, XS,Apparel,2,2,2,2.0,76.0,38.0,38.0
+9195907,Youth Jumbo Print Tee White,Google, MD,Apparel,4,4,4,5.0,74.0,15.0,14.8
+9196443,Stan and Friends Toddler Tee Green,Google, 5/6T,Apparel,5,5,5,5.0,74.0,14.8,14.8
+9184842,Google Tee Red,Google, XS,Clearance,5,5,5,8.0,73.0,9.4,9.13
+9197705,Google PNW Campus Zip Hoodie,Google, SM,Clearance,2,2,2,2.0,73.0,36.5,36.5
+9197985,Google Sunnyvale Campus Zip Hoodie,Google, XS,Campus Collection,2,2,2,2.0,73.0,36.5,36.5
+9197414,Google SF Campus Zip Hoodie,Google, LG,Clearance,2,2,2,2.0,73.0,36.5,36.5
+9195795,YouTube Icon Tee Charcoal,YouTube, 2XL,Apparel,4,4,4,4.0,72.0,18.0,18.0
+9188207,Google Laptop Sleeve Charcoal,Google,Single Option Only,Accessories,4,4,4,4.0,72.0,18.0,18.0
+9195229,Google Youth FC Longsleeve Charcoal,Google, SM,Apparel,2,2,2,3.0,72.0,24.0,24.0
+9195030,Google Tudes Thermal Bottle,Google,Single Option Only,Drinkware,2,2,2,2.0,72.0,36.0,36.0
+9184980,Android Small Trace Journal Black,Android,Single Option Only,Notebooks & Journals,7,7,7,13.0,71.0,5.29,5.46
+9196872,Google Felt Luggage Tag,Google,Single Option Only,Clearance,7,7,7,11.0,71.0,6.57,6.45
+9195790,YouTube Icon Tee Charcoal,YouTube, XS,Apparel,3,3,3,4.0,71.0,18.0,17.75
+9196902,"#IamRemarkable Journal","#IamRemarkable",Single Option Only,Stationery,11,11,10,11.0,70.0,6.36,6.36
+9196434,Stan and Friends Onesie Green,Google, 12/18 MONTHS,Apparel,4,4,4,5.0,70.0,14.0,14.0
+9197347,Google Boulder Campus Unisex Tee,Google, MD,Clearance,4,4,4,5.0,70.0,14.0,14.0
+9195919,Google Summer19 Crew Grey,Google, XL,Apparel,2,2,2,2.0,70.0,35.0,35.0
+9195024,Google Women's Kirkland Pullover,"", XS,Apparel,2,2,1,2.0,70.0,35.0,35.0
+9196811,Android Pocket Tee Navy,Android, SM,Apparel,3,3,3,3.0,69.0,23.0,23.0
+9195879,Unisex Google Pocket Tee Grey,Google, SM,Apparel,4,4,4,4.0,68.0,17.0,17.0
+9196407,Android Garden Tee Orange,Android, LG,Apparel,4,4,4,4.0,68.0,17.0,17.0
+9196694,Google Youth Hero Tee Grey,Google, MD,Apparel,3,3,3,3.0,67.0,22.33,22.33
+9196685,Google Youth Badge Tee Navy,Google, SM,Apparel,4,4,4,5.0,66.0,13.0,13.2
+9188264,Google Tee Grey,Google, XS,Uncategorized Items,6,6,6,7.0,65.0,9.33,9.29
+9195936,Google Color Block Notebook,Google,Single Option Only,Stationery,5,5,5,6.0,64.0,10.4,10.67
+9196687,Google Youth Badge Tee Navy,Google, LG,Apparel,4,4,4,4.0,64.0,16.0,16.0
+9196406,Android Garden Tee Orange,Android, MD,Apparel,4,4,4,4.0,64.0,16.0,16.0
+9196405,Android Garden Tee Orange,Android, SM,Apparel,4,4,4,4.0,64.0,16.0,16.0
+9197983,Google Mountain View Campus Zip Hoodie,Google, 2XL,Campus Collection,2,2,2,2.0,64.0,32.0,32.0
+9197412,Google SF Campus Zip Hoodie,Google, SM,Clearance,2,2,2,2.0,64.0,32.0,32.0
+9197990,Google Sunnyvale Campus Zip Hoodie,Google, 2XL,Campus Collection,2,2,2,2.0,64.0,32.0,32.0
+9197387,Google LA Campus Zip Hoodie,Google, LG,Clearance,2,2,2,2.0,64.0,32.0,32.0
+9197020,Google Austin Campus Zip Hoodie,Google, MD,Campus Collection,2,2,2,2.0,64.0,32.0,32.0
+9197021,Google Austin Campus Zip Hoodie,Google, LG,Campus Collection,2,2,2,2.0,64.0,32.0,32.0
+9184829,Google Light Pen Blue,Google,Single Option Only,Writing Instruments,20,20,20,35.0,63.0,2.0,1.8
+9196705,Google Yellow YoYo,Google,Single Option Only,New,2,2,2,16.0,63.0,3.5,3.94
+9196778,Google Sherpa Vest Black,Google, LG,Apparel,1,1,1,1.0,63.0,63.0,63.0
+9196776,Google Sherpa Vest Black,Google, SM,Apparel,1,1,1,1.0,63.0,63.0,63.0
+9184831,Google Light Pen Green,Google,Single Option Only,Writing Instruments,18,18,18,32.0,62.0,2.0,1.94
+9195802,YouTube Icon Tee Grey,YouTube, 2XL,Apparel,3,3,3,3.0,62.0,20.67,20.67
+9196698,Google Youth Hero Tee Maroon,Google, MD,Apparel,3,3,3,3.0,62.0,20.67,20.67
+9195010,Google Men's Discovery Lt. Rain Shell,"", 2XL,Uncategorized Items,1,1,1,1.0,62.0,62.0,62.0
+9180842,Maze Pen,Google,Single Option Only,Office,18,18,18,66.0,60.0,1.0,0.91
+9196908,"#IamRemarkable Unisex T-Shirt","#IamRemarkable", LG,Apparel,6,6,6,6.0,60.0,10.0,10.0
+9197955,Google Mountain View Campus Unisex Tee,Google, SM,Campus Collection,3,3,3,4.0,60.0,15.33,15.0
+9197372,Google Infant Hero Tee Olive,Google, 12/18 MONTHS,Apparel,4,4,4,4.0,60.0,15.0,15.0
+9196442,Stan and Friends Toddler Tee Green,Google, 4T,Apparel,4,4,4,4.0,60.0,15.0,15.0
+9195236,Google Toddler FC Tee Charcoal,Google, 2T,Apparel,3,3,3,3.0,60.0,20.0,20.0
+9195731,Google Campus Bike Eco Tee Navy,Google, XS,Apparel,3,3,3,3.0,60.0,20.0,20.0
+9195827,YouTube Standards Zip Hoodie Black,YouTube, XL,Apparel,1,1,1,1.0,60.0,60.0,60.0
+9195937,Google Confetti Task Pad,Google,Single Option Only,Office,4,4,4,9.0,59.0,7.0,6.56
+9196906,"#IamRemarkable Unisex T-Shirt","#IamRemarkable", SM,Apparel,5,5,5,6.0,59.0,10.0,9.83
+9196856,Android Iconic Hat Black,Android,Single Option Only,Clearance,5,5,5,6.0,58.0,9.8,9.67
+9195798,YouTube Icon Tee Grey,YouTube, SM,Apparel,3,3,3,3.0,58.0,19.33,19.33
+9196918,"#IamRemarkable Unisex Hoodie","#IamRemarkable", LG,Apparel,2,2,2,2.0,58.0,29.0,29.0
+9195926,Google Red Kids Sunglasses,Google,Single Option Only,Accessories,10,10,10,14.0,57.0,4.1,4.07
+9196684,Google Toddler Hero Tee Olive,Google, 5/6T,Apparel,2,2,2,3.0,57.0,19.0,19.0
+9196871,Google Tech Taco,Google,Single Option Only,New,6,6,6,17.0,56.0,3.17,3.29
+9196784,Google Emoji Magnet Set,Google,Single Option Only,Small Goods,5,5,5,7.0,56.0,8.0,8.0
+9197592,Google Kirkland Campus Unisex Tee,Google, LG,Clearance,4,4,4,4.0,56.0,14.0,14.0
+9196959,Google NYC Campus Ladies Tee,Google, SM,Campus Collection,4,4,4,4.0,56.0,14.0,14.0
+9196452,Google Beekeepers Onesie Pink,Google, NEWBORN,Apparel,4,4,4,4.0,56.0,14.0,14.0
+9196382,Google Mural Tote,Google,Single Option Only,Bags,4,4,4,4.0,56.0,14.0,14.0
+9196982,Google Chicago Campus Unisex Tee,Google, LG,Campus Collection,4,4,4,4.0,56.0,14.0,14.0
+9196453,Google Beekeepers Onesie Pink,Google, 6M,Apparel,3,3,3,4.0,56.0,14.0,14.0
+9196953,Google NYC Campus Unisex Tee,Google, SM,Campus Collection,4,4,4,4.0,56.0,14.0,14.0
+9196427,Stan and Friends Tee Green,Google, MD,Apparel,3,3,3,4.0,56.0,14.0,14.0
+9196412,Google Beekeepers Tee Mint,Google, SM,Apparel,4,4,4,4.0,56.0,14.0,14.0
+9197974,Google Sunnyvale Campus Ladies Tee,Google, MD,Campus Collection,4,4,4,4.0,56.0,14.0,14.0
+9196981,Google Chicago Campus Unisex Tee,Google, MD,Campus Collection,4,4,4,4.0,56.0,14.0,14.0
+9196889,Google Medium Pet Collar (Blue/Green),Google,Single Option Only,Accessories,2,2,2,2.0,56.0,28.0,28.0
+9197814,Google Large Pet Leash (Red/Yellow),Google,Single Option Only,Accessories,2,2,2,2.0,56.0,28.0,28.0
+9196891,Google Medium Pet Leash (Blue/Green),Google,Single Option Only,Accessories,2,2,2,2.0,56.0,28.0,28.0
+9197949,Google Sunnyvale Campus Tote,Google,Single Option Only,Campus Collection,6,6,6,9.0,55.0,6.0,6.11
+9185161,Google Crewneck Sweatshirt Grey,Google, 3XL,Uncategorized Items,1,1,1,1.0,55.0,55.0,55.0
+9199123,Google Land & Sea French Terry Sweatshirt,Google, 2XL,Shop by Brand,1,1,1,1.0,55.0,55.0,55.0
+9188228,Google 24 oz Ring Bottle Red,Google,Single Option Only,Google,8,8,8,9.0,54.0,6.13,6.0
+9196846,Android Iconic Notebook,Android,Single Option Only,New,1,1,1,4.0,54.0,14.0,13.5
+9195801,YouTube Icon Tee Grey,YouTube, XL,Apparel,3,3,3,3.0,54.0,18.0,18.0
+9196971,Google NYC Campus Sticker,Google,Single Option Only,Campus Collection,20,20,20,49.0,53.0,1.0,1.08
+9195846,Google Pen Citron,Google,Single Option Only,Clearance,17,17,17,49.0,52.0,1.0,1.06
+9196805,Android Pocket Tee Green,Android, MD,Apparel,2,2,2,2.0,52.0,26.0,26.0
+9196917,"#IamRemarkable Unisex Hoodie","#IamRemarkable", MD,Apparel,2,2,2,2.0,52.0,26.0,26.0
+9196896,Google Cork Tablet Case,Google,Single Option Only,Accessories,3,3,3,3.0,51.0,17.0,17.0
+9181151,Gift Card - $50.00,"",Single Option Only,Gift Cards,1,1,1,1.0,50.0,50.0,50.0
+9195847,Google Pen Red,Google,Single Option Only,Stationery,6,6,6,35.0,49.0,1.17,1.4
+9184830,Google Light Pen Red,Google,Single Option Only,Writing Instruments,17,17,17,27.0,49.0,2.0,1.81
+9196861,Google Cork Journal,Google,Single Option Only,New,7,7,4,7.0,49.0,7.0,7.0
+9184856,Google Tee Yellow,Google, 3XL,Clearance,4,4,4,5.0,49.0,10.0,9.8
+9195017,Google Women's Discovery Lt. Rain Shell,Google, 2XL,Apparel,1,1,1,1.0,49.0,49.0,49.0
+9196419,Flamingo and Friends Tee Blue,Google, SM,Apparel,3,3,3,3.0,48.0,16.0,16.0
+9196420,Flamingo and Friends Tee Blue,Google, MD,Apparel,3,3,3,3.0,48.0,16.0,16.0
+9195910,Womens Google Striped LS,Google, XS,Apparel,3,3,3,3.0,48.0,16.0,16.0
+9196704,Google Blue YoYo,Google,Single Option Only,New,6,6,6,13.0,47.0,3.33,3.62
+9197399,Google LA Campus Bottle,Google,Single Option Only,Campus Collection,4,4,4,4.0,47.0,11.75,11.75
+9195927,Google Blue Kids Sunglasses,Google,Single Option Only,Accessories,7,7,7,11.0,46.0,4.29,4.18
+9196874,Google Felt Strap Keyring,Google,Single Option Only,New,4,4,4,4.0,46.0,11.5,11.5
+9196932,Google Cambridge Campus Ladies Tee,Google, MD,Campus Collection,3,3,3,3.0,46.0,15.33,15.33
+9197391,Google LA Campus Ladies Tee,Google, SM,Clearance,2,2,2,3.0,46.0,16.0,15.33
+9196414,Google Beekeepers Tee Mint,Google, LG,Apparel,3,3,3,3.0,46.0,15.33,15.33
+9199164,BLM Unisex Pullover Hoodie,Google, MD,Black Lives Matter,1,1,1,1.0,46.0,46.0,46.0
+9184866,Google Tee Blue,Google, XS,Uncategorized Items,5,5,4,5.0,45.0,9.0,9.0
+9197329,"#IamRemarkable Pen","",Single Option Only,Writing Instruments,3,3,2,3.0,45.0,15.0,15.0
+9196859,Google Recycled Pen Black,Google,Single Option Only,New,11,11,11,27.0,44.0,2.0,1.63
+9196802,Android Iconic Pin,Android,Single Option Only,New,12,12,9,13.0,44.0,3.33,3.38
+9195800,YouTube Icon Tee Grey,YouTube, LG,Apparel,1,1,1,2.0,44.0,22.0,22.0
+9199118,Google Land & Sea French Terry Sweatshirt,Google, XS,Shop by Brand,1,1,1,1.0,44.0,44.0,44.0
+9196847,Android Iconic Crewneck Sweatshirt,Android, XS,Apparel,1,1,1,1.0,44.0,44.0,44.0
+9196619,Google Crewneck Sweatshirt Green,Google, 3XL,Apparel,1,1,1,1.0,44.0,44.0,44.0
+9184912,Google Crewneck Sweatshirt Navy,Google, XS,Apparel,1,1,1,1.0,44.0,44.0,44.0
+9195843,Google Pen Neon Coral,Google,Single Option Only,Stationery,13,13,13,29.0,43.0,1.31,1.48
+9196893,Google Cork Key Ring,Google,Single Option Only,Accessories,4,4,4,6.0,43.0,7.0,7.17
+9188231,Google Recycled Notebook Set Natural,Google,Single Option Only,Office,4,4,4,4.0,43.0,10.75,10.75
+9196389,Supernatural Paper Lunch Sack,Google,Single Option Only,Bags,2,2,2,2.0,43.0,21.5,21.5
+9196714,Google Totepak,Google,Single Option Only,New,2,2,2,2.0,43.0,21.5,21.5
+9188256,Google Women's Black Tee,Google, 2XL,Apparel,3,3,3,3.0,42.0,14.0,14.0
+9197379,Google LA Campus Unisex Tee,Google, MD,Clearance,3,3,3,3.0,42.0,14.0,14.0
+9196986,Google Chicago Campus Ladies Tee,Google, SM,Campus Collection,2,2,2,3.0,42.0,14.0,14.0
+9197371,Google Infant Hero Tee Olive,Google, 6/12 MONTHS,Apparel,3,3,3,3.0,42.0,14.0,14.0
+9197975,Google Sunnyvale Campus Ladies Tee,Google, LG,Campus Collection,3,3,3,3.0,42.0,14.0,14.0
+9197392,Google LA Campus Ladies Tee,Google, MD,Clearance,2,2,2,3.0,42.0,14.0,14.0
+9196432,Stan and Friends Onesie Green,Google, 3/6 MONTHS,Apparel,3,3,3,3.0,42.0,14.0,14.0
+9196416,Google Beekeepers Tee Mint,Google, 2XL,Apparel,3,3,3,3.0,42.0,14.0,14.0
+9196433,Stan and Friends Onesie Green,Google, 6/12 MONTHS,Apparel,3,3,3,3.0,42.0,14.0,14.0
+9199077,Google Land & Sea Women's Eco Tee,Google, SM,Apparel,2,2,2,2.0,40.0,20.0,20.0
+9195796,YouTube Icon Tee Charcoal,YouTube, 3XL,Apparel,2,2,2,2.0,40.0,20.0,20.0
+9195734,Google Campus Bike Eco Tee Navy,Google, LG,"",1,1,1,2.0,40.0,20.0,20.0
+9195238,Google Toddler FC Tee Charcoal,Google, 4T,Apparel,2,2,2,2.0,40.0,20.0,20.0
+9195744,Google Dino Game Tee,Google, 3XL,Apparel,1,1,1,1.0,40.0,40.0,40.0
+9197039,Google Toddler Hero Tee Black,Google, 2T,Apparel,3,3,3,3.0,39.0,13.0,13.0
+9196686,Google Youth Badge Tee Navy,Google, MD,Apparel,3,3,3,3.0,39.0,13.0,13.0
+9195842,Google Pen Bright Blue,Google,Single Option Only,Stationery,13,13,13,25.0,38.0,1.38,1.52
+9196270,Google Mural Sticker Sheet,Google,Single Option Only,Small Goods,14,14,14,17.0,38.0,2.14,2.24
+9197396,Google LA Campus Tote,Google,Single Option Only,Campus Collection,6,6,6,6.0,38.0,6.33,6.33
+9188333,Google Tonal Tee Coral,Google, XS,Uncategorized Items,3,3,3,4.0,38.0,9.67,9.5
+9196683,Google Toddler Hero Tee Olive,Google, 4T,Apparel,2,2,2,2.0,38.0,19.0,19.0
+9196642,Google Toddler Tee White,Google, 3T,Apparel,2,2,2,2.0,38.0,19.0,19.0
+9196736,Google Cotopaxi Shell,Google, 2XL,Apparel,1,1,1,1.0,38.0,38.0,38.0
+9196821,Android Pocket Toddler Tee Navy,Android, 2T,Apparel,1,1,1,2.0,37.0,18.0,18.5
+9188270,Google Tee Grey,Google, 3XL,Uncategorized Items,4,4,4,4.0,36.0,9.0,9.0
+9184858,Google Tee Green,Google, XS,Clearance,4,4,4,4.0,36.0,9.0,9.0
+9196822,Android Pocket Toddler Tee Navy,Android, 3T,Apparel,2,2,2,2.0,36.0,18.0,18.0
+9196409,Android Garden Tee Orange,Android, 2XL,Apparel,2,2,2,2.0,36.0,18.0,18.0
+9195882,Unisex Google Pocket Tee Grey,Google, XL,Apparel,2,2,2,2.0,36.0,18.0,18.0
+9197603,Google Kirkland Campus Mug,Google,Single Option Only,Campus Collection,5,5,5,5.0,35.0,7.0,7.0
+9195920,Google Summer19 Crew Grey,Google, 2XL,Apparel,1,1,1,1.0,35.0,35.0,35.0
+9196269,Google Pride Sticker,Google,Single Option Only,Shop by Brand,22,22,21,44.0,34.0,1.0,0.77
+9188311,Android Lumberjack Pin,Android,Single Option Only,Accessories,8,8,8,8.0,34.0,4.25,4.25
+9197427,Google SF Campus Mug,Google,Single Option Only,Campus Collection,4,4,4,5.0,34.0,7.0,6.8
+9197026,Google Austin Campus Tote,Google,Single Option Only,Campus Collection,4,4,4,5.0,34.0,7.0,6.8
+9196923,Google Cambridge Campus Bottle,Google,Single Option Only,Campus Collection,3,3,3,3.0,33.0,11.0,11.0
+9196868,Stainless Straight Straw/Cleaner,Google,Single Option Only,New,6,6,6,11.0,32.0,3.0,2.91
+9196703,Google Red YoYo,Google,Single Option Only,New,6,6,6,10.0,32.0,3.0,3.2
+9196865,Google Bottle Cleaner,Google,Single Option Only,"",3,3,3,4.0,32.0,8.0,8.0
+9196915,"#IamRemarkable Ladies T-Shirt","#IamRemarkable", 2XL,Apparel,3,3,3,3.0,32.0,10.67,10.67
+9196960,Google NYC Campus Ladies Tee,Google, MD,Campus Collection,2,2,2,2.0,32.0,16.0,16.0
+9196438,Stan and Friends Youth Tee Green,Google, LG,Apparel,2,2,2,2.0,32.0,16.0,16.0
+9197384,Google LA Campus Zip Hoodie,Google, XS,Clearance,1,1,1,1.0,32.0,32.0,32.0
+9196994,Google Chicago Campus Zip Hoodie,Google, LG,Campus Collection,1,1,1,1.0,32.0,32.0,32.0
+9197355,Google Boulder Campus Zip Hoodie,Google, LG,Clearance,1,1,1,1.0,32.0,32.0,32.0
+9197979,Google Mountain View Campus Zip Hoodie,Google, SM,Campus Collection,1,1,1,1.0,32.0,32.0,32.0
+9197352,Google Boulder Campus Zip Hoodie,Google, XS,Clearance,1,1,1,1.0,32.0,32.0,32.0
+9197982,Google Mountain View Campus Zip Hoodie,Google, XL,Campus Collection,1,1,1,1.0,32.0,32.0,32.0
+9196938,Google Cambridge Campus Zip Hoodie,Google, MD,Campus Collection,1,1,1,1.0,32.0,32.0,32.0
+9197986,Google Sunnyvale Campus Zip Hoodie,Google, SM,Campus Collection,1,1,1,1.0,32.0,32.0,32.0
+9195389,Google Youth F/C Pullover Hoodie,Google, MD,Apparel,1,1,1,1.0,32.0,32.0,32.0
+9196995,Google Chicago Campus Zip Hoodie,Google, XL,Campus Collection,1,1,1,1.0,32.0,32.0,32.0
+9197019,Google Austin Campus Zip Hoodie,Google, SM,Campus Collection,1,1,1,1.0,32.0,32.0,32.0
+9197022,Google Austin Campus Zip Hoodie,Google, XL,Campus Collection,1,1,1,1.0,32.0,32.0,32.0
+9180867,Google Frisbee,Google,Single Option Only,Shop by Brand,9,9,9,22.0,31.0,1.44,1.41
+9184848,Google Tee Red,Google, 3XL,Clearance,3,3,3,3.0,31.0,10.33,10.33
+9196913,"#IamRemarkable Ladies T-Shirt","#IamRemarkable", LG,Apparel,3,3,3,3.0,30.0,10.0,10.0
+9195942,Google Confetti Accessory Pouch,Google,Single Option Only,Bags,3,3,3,3.0,30.0,10.0,10.0
+9197041,Google Toddler Hero Tee Black,Google, 4T,Apparel,2,2,2,2.0,30.0,15.0,15.0
+9195844,Google Pen Lilac,Google,Single Option Only,Stationery,13,13,13,22.0,29.0,1.08,1.32
+9199126,Google Land & Sea Tech Taco,Google,Single Option Only,Shop by Brand,6,6,6,9.0,29.0,3.17,3.22
+9196909,"#IamRemarkable Unisex T-Shirt","#IamRemarkable", XL,Apparel,2,2,2,3.0,29.0,10.0,9.67
+9196808,Android Pocket Tee Green,Android, 2XL,Apparel,1,1,1,1.0,29.0,29.0,29.0
+9196798,Android Iconic Pen,Android,Single Option Only,New,11,11,11,17.0,28.0,1.55,1.65
+9188198,Google Small Cable Organizer Blue,Google,Single Option Only,Accessories,4,4,4,12.0,28.0,2.0,2.33
+9188314,Android Hipster Pin,Android,Single Option Only,Accessories,5,5,5,5.0,28.0,5.6,5.6
+9197015,Google Austin Campus Ladies Tee,Google, LG,Campus Collection,2,2,2,2.0,28.0,14.0,14.0
+9196961,Google NYC Campus Ladies Tee,Google, LG,Campus Collection,1,1,1,2.0,28.0,14.0,14.0
+9196413,Google Beekeepers Tee Mint,Google, MD,Apparel,2,2,2,2.0,28.0,14.0,14.0
+9196437,Stan and Friends Youth Tee Green,Google, MD,Apparel,2,2,2,2.0,28.0,14.0,14.0
+9197596,Google Kirkland Campus Ladies Tee,Google, SM,Clearance,2,2,2,2.0,28.0,14.0,14.0
+9197406,Google SF Campus Unisex Tee,Google, MD,Clearance,2,2,2,2.0,28.0,14.0,14.0
+9197713,Google PNW Campus Unisex Tee,Google, MD,Clearance,2,2,2,2.0,28.0,14.0,14.0
+9196445,Google Beekeepers Youth Tee Pink,Google, MD,Apparel,2,2,2,2.0,28.0,14.0,14.0
+9196425,Stan and Friends Tee Green,Google, XS,Apparel,2,2,2,2.0,28.0,14.0,14.0
+9197968,Google Mountain View Campus Ladies Tee,Google, SM,Campus Collection,2,2,2,2.0,28.0,14.0,14.0
+9197969,Google Mountain View Campus Ladies Tee,Google, MD,Campus Collection,2,2,2,2.0,28.0,14.0,14.0
+9197812,Google Large Pet Collar (Red/Yellow),Google,Single Option Only,Accessories,1,1,1,1.0,28.0,28.0,28.0
+9197811,Google Medium Pet Collar (Red/Yellow),Google,Single Option Only,Accessories,1,1,1,1.0,28.0,28.0,28.0
+9196892,Google Large Pet Leash (Blue/Green),Google,Single Option Only,Accessories,1,1,1,1.0,28.0,28.0,28.0
+9184961,YouTube Women's Favorite Tee White,YouTube, 2XL,Uncategorized Items,3,3,3,3.0,27.0,9.0,9.0
+9197992,Google Jotter Task Pad,Google,Single Option Only,Shop by Brand,9,9,6,11.0,26.0,2.22,2.36
+9188193,Google Cloth & Pouch Black,Google,Single Option Only,Accessories,4,4,4,8.0,26.0,3.25,3.25
+9196267,Google Small White Gift Bag 5/PK,Google,Single Option Only,New,4,4,4,4.0,26.0,6.5,6.5
+9196689,Google Youth Badge Tee Olive,Google, SM,Apparel,2,2,2,2.0,26.0,13.0,13.0
+9196691,Google Youth Badge Tee Olive,Google, LG,Apparel,2,2,2,2.0,26.0,13.0,13.0
+9196919,"#IamRemarkable Unisex Hoodie","#IamRemarkable", XL,Apparel,1,1,1,1.0,26.0,26.0,26.0
+9196712,Google Split Seam Tee Olive,Google, XL,Apparel,1,1,1,1.0,26.0,26.0,26.0
+9196916,"#IamRemarkable Unisex Hoodie","#IamRemarkable", SM,Apparel,1,1,1,1.0,26.0,26.0,26.0
+9197398,Google LA Campus Sticker,Google,Single Option Only,Campus Collection,10,10,9,24.0,25.0,1.0,1.04
+9196782,Google Maps Pin,Google,Single Option Only,New,4,4,4,4.0,25.0,6.25,6.25
+9196843,Android Iconic Backpack,Android,Single Option Only,New,1,1,1,1.0,25.0,25.0,25.0
+9196835,Android Pocket Youth Tee Green,Android, MD,Apparel,1,1,1,1.0,25.0,25.0,25.0
+9196840,Android Pocket Youth Tee Navy,Android, MD,Apparel,1,1,1,1.0,25.0,25.0,25.0
+9196836,Android Pocket Youth Tee Green,Android, LG,Apparel,1,1,1,1.0,25.0,25.0,25.0
+9195845,Google Pen Grass Green,Google,Single Option Only,Stationery,7,7,7,15.0,24.0,1.57,1.6
+9196949,Google NYC Campus Lapel Pin,Google,Single Option Only,Campus Collection,7,7,7,7.0,24.0,3.43,3.43
+9196286,Google Women's Pride Eco-Tee Black,Google, XL,Apparel,2,2,2,2.0,24.0,12.0,12.0
+9196634,Google Red Speckled Tee,Google, XS,Apparel,1,1,1,1.0,24.0,24.0,24.0
+9195211,Google Tudes Recycled Tee,Google, XL,Apparel,1,1,1,1.0,24.0,24.0,24.0
+9196696,Google Youth Hero Tee Grey,Google, XL,Apparel,1,1,1,1.0,24.0,24.0,24.0
+9196815,Android Pocket Tee Navy,Android, 2XL,Apparel,1,1,1,1.0,23.0,23.0,23.0
+9197367,Google Boulder Campus Bottle,Google,Single Option Only,Campus Collection,2,2,2,2.0,22.0,11.0,11.0
+9195803,YouTube Icon Tee Grey,YouTube, 3XL,Apparel,1,1,1,1.0,22.0,22.0,22.0
+9196860,Google Recycled Pen Green,Google,Single Option Only,New,4,4,4,13.0,21.0,2.0,1.62
+9197993,Android Jotter Task Pad,Android,Single Option Only,Shop by Brand,6,6,6,8.0,21.0,2.5,2.63
+9196709,Google Split Seam Tee Olive,Google, SM,Apparel,1,1,1,1.0,21.0,21.0,21.0
+9196625,Google Heather Green Speckled Tee,Google, 2XL,Apparel,1,1,1,1.0,21.0,21.0,21.0
+9197585,Google Seattle Campus Sticker,Google,Single Option Only,Campus Collection,9,9,9,19.0,20.0,1.0,1.05
+9196910,"#IamRemarkable Unisex T-Shirt","#IamRemarkable", 2XL,Apparel,2,2,2,2.0,20.0,10.0,10.0
+9199079,Google Land & Sea Women's Eco Tee,Google, LG,Apparel,1,1,1,1.0,20.0,20.0,20.0
+9195263,Google Toddler FC Tee Charcoal,Google, 5T,Apparel,1,1,1,1.0,20.0,20.0,20.0
+9196833,Android Pocket Youth Tee Green,Android, XS,Apparel,1,1,1,1.0,20.0,20.0,20.0
+9196410,Android Garden Tee Orange,Android, 3XL,Apparel,1,1,1,1.0,20.0,20.0,20.0
+9199080,Google Land & Sea Women's Eco Tee,Google, XL,Apparel,1,1,1,1.0,20.0,20.0,20.0
+9195228,Google Youth FC Tee Charcoal,Google, XL,Apparel,1,1,1,1.0,20.0,20.0,20.0
+9195737,Google Campus Bike Eco Tee Navy,Google, 3XL,Apparel,1,1,1,1.0,20.0,20.0,20.0
+9196641,Google Toddler Tee White,Google, 2T,Apparel,1,1,1,1.0,19.0,19.0,19.0
+9196681,Google Toddler Hero Tee Olive,Google, 2T,Apparel,1,1,1,1.0,19.0,19.0,19.0
+9196682,Google Toddler Hero Tee Olive,Google, 3T,Apparel,1,1,1,1.0,19.0,19.0,19.0
+9196693,Google Youth Hero Tee Grey,Google, SM,Apparel,1,1,1,1.0,19.0,19.0,19.0
+9196643,Google Toddler Tee White,Google, 4T,Apparel,1,1,1,1.0,19.0,19.0,19.0
+9196999,Google Chicago Campus Tote,Google,Single Option Only,Campus Collection,3,3,3,3.0,18.0,6.0,6.0
+9197364,Google Boulder Campus Tote,Google,Single Option Only,Campus Collection,3,3,3,3.0,18.0,6.0,6.0
+9188325,Google Tonal Tee Spearmint,Google, XS,Uncategorized Items,2,2,2,2.0,18.0,9.0,9.0
+9197035,Android Pocket Toddler Tee White,Android, 3T,Apparel,1,1,1,1.0,18.0,18.0,18.0
+9197007,Google Austin Campus Unisex Tee,Google, SM,Campus Collection,1,1,1,1.0,18.0,18.0,18.0
+9197564,Google PNW Campus Ladies Tee,Google, 2XL,Clearance,1,1,1,1.0,18.0,18.0,18.0
+9197033,Android Pocket Onesie White,Android, 18/24 MONTHS,Apparel,1,1,1,1.0,18.0,18.0,18.0
+9196824,Android Pocket Toddler Tee Navy,Android, 5/6T,Apparel,1,1,1,1.0,18.0,18.0,18.0
+9197359,Google Boulder Campus Ladies Tee,Google, SM,Clearance,1,1,1,1.0,18.0,18.0,18.0
+9197562,Google PNW Campus Ladies Tee,Google, LG,Clearance,1,1,1,1.0,18.0,18.0,18.0
+9196411,Google Beekeepers Tee Mint,Google, XS,Apparel,1,1,1,1.0,18.0,18.0,18.0
+9197972,Google Mountain View Campus Ladies Tee,Google, 2XL,Campus Collection,1,1,1,1.0,18.0,18.0,18.0
+9195765,Google Tee Mint Green,Google, 3XL,Apparel,1,1,1,1.0,18.0,18.0,18.0
+9196943,Google Cambridge Campus Sticker,Google,Single Option Only,Campus Collection,4,4,4,16.0,17.0,1.0,1.06
+9188200,Google Pen Grey,Google,Single Option Only,Office,8,8,8,12.0,17.0,1.25,1.42
+9196688,Google Youth Badge Tee Navy,Google, XL,Apparel,1,1,1,1.0,17.0,17.0,17.0
+9197003,Google Austin Campus Lapel Pin,Google,Single Option Only,Campus Collection,5,5,5,5.0,16.0,3.2,3.2
+9196421,Flamingo and Friends Tee Blue,Google, LG,Apparel,1,1,1,1.0,16.0,16.0,16.0
+9195934,Google Confetti Pen White,Google,Single Option Only,Office,5,5,5,9.0,14.0,1.4,1.56
+9196904,"#IamRemarkable Lapel Pin","#IamRemarkable",Single Option Only,Lifestyle,4,4,4,6.0,14.0,2.5,2.33
+9197424,Google SF Campus Lapel Pin,Google,Single Option Only,Campus Collection,4,4,4,4.0,14.0,3.5,3.5
+9196900,"#IamRemarkable Tote","#IamRemarkable",Single Option Only,Bags,2,2,2,2.0,14.0,7.0,7.0
+9197393,Google LA Campus Ladies Tee,Google, LG,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9195759,Google Tee Mint Green,Google, XS,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9197597,Google Kirkland Campus Ladies Tee,Google, MD,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9196448,Google Beekeepers Toddler Tee Pink,Google, 2T,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9196449,Google Beekeepers Toddler Tee Pink,Google, 3T,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9196926,Google Cambridge Campus Unisex Tee,Google, MD,Campus Collection,1,1,1,1.0,14.0,14.0,14.0
+9197373,Google Infant Hero Tee Olive,Google, 18/24 MONTHS,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9197363,Google Boulder Campus Ladies Tee,Google, 2XL,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9195909,Youth Jumbo Print Tee White,Google, XL,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9197591,Google Kirkland Campus Unisex Tee,Google, MD,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9196426,Stan and Friends Tee Green,Google, SM,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9197348,Google Boulder Campus Unisex Tee,Google, LG,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9197382,Google LA Campus Unisex Tee,Google, 2XL,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9197395,Google LA Campus Ladies Tee,Google, 2XL,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9197346,Google Boulder Campus Unisex Tee,Google, SM,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9196446,Google Beekeepers Youth Tee Pink,Google, LG,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9196440,Stan and Friends Toddler Tee Green,Google, 2T,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9196929,Google Cambridge Campus Unisex Tee,Google, 2XL,Campus Collection,1,1,1,1.0,14.0,14.0,14.0
+9196441,Stan and Friends Toddler Tee Green,Google, 3T,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9197590,Google Kirkland Campus Unisex Tee,Google, SM,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9197595,Google Kirkland Campus Unisex Tee,Google, 3XL,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9197976,Google Sunnyvale Campus Ladies Tee,Google, XL,Campus Collection,1,1,1,1.0,14.0,14.0,14.0
+9196435,Stan and Friends Onesie Green,Google, 18/24 MONTHS,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9196455,Google Beekeepers Onesie Pink,Google, 18M,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9197579,Google Seattle Campus Ladies Tee,Google, SM,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9195908,Youth Jumbo Print Tee White,Google, LG,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9197383,Google LA Campus Unisex Tee,Google, 3XL,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9197361,Google Boulder Campus Ladies Tee,Google, LG,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9196987,Google Chicago Campus Ladies Tee,Google, MD,Campus Collection,1,1,1,1.0,14.0,14.0,14.0
+9196450,Google Beekeepers Toddler Tee Pink,Google, 4T,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9196415,Google Beekeepers Tee Mint,Google, XL,Apparel,1,1,1,1.0,14.0,14.0,14.0
+9197712,Google PNW Campus Unisex Tee,Google, SM,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9197970,Google Mountain View Campus Ladies Tee,Google, LG,Campus Collection,1,1,1,1.0,14.0,14.0,14.0
+9197422,Google SF Campus Ladies Tee,Google, 2XL,Clearance,1,1,1,1.0,14.0,14.0,14.0
+9197366,Google Boulder Campus Sticker,Google,Single Option Only,Campus Collection,3,3,3,12.0,13.0,1.0,1.08
+9197042,Google Toddler Hero Tee Black,Google, 5/6T,Apparel,1,1,1,1.0,13.0,13.0,13.0
+9196692,Google Youth Badge Tee Olive,Google, XL,Apparel,1,1,1,1.0,13.0,13.0,13.0
+9197040,Google Toddler Hero Tee Black,Google, 3T,Apparel,1,1,1,1.0,13.0,13.0,13.0
+9195888,Unisex Google Jumbo Print Tee White,Google, XL,Apparel,1,1,1,1.0,12.0,12.0,12.0
+9197604,Google Bellevue Campus Sticker,Google,Single Option Only,Campus Collection,1,1,1,10.0,11.0,1.0,1.1
+9196844,Android Iconic 4&quot; Decal,Android,Single Option Only,New,6,6,6,9.0,11.0,1.33,1.22
+9196845,Android Iconic Sticker Sheet,Android,Single Option Only,New,4,4,4,4.0,11.0,2.75,2.75
+9196914,"#IamRemarkable Ladies T-Shirt","#IamRemarkable", XL,Apparel,1,1,1,1.0,10.0,10.0,10.0
+9195293,Candy Cane Android Cardboard Sculpture,Android,Single Option Only,Accessories,1,1,1,1.0,8.0,8.0,8.0
+9197397,Google LA Campus Lapel Pin,Google,Single Option Only,Campus Collection,2,2,2,2.0,7.0,3.5,3.5
+9188313,Android Geek Pin,Android,Single Option Only,Accessories,1,1,1,1.0,6.0,6.0,6.0
+9196944,Google Cambridge Campus Tote,Google,Single Option Only,Campus Collection,1,1,1,1.0,6.0,6.0,6.0
+9182173,Google Stylus Pen w/ LED Light,Google,Single Option Only,Office,1,1,1,1.0,4.0,4.0,4.0
+9197601,Google Kirkland Campus Lapel Pin,Google,Single Option Only,Campus Collection,1,1,1,1.0,3.0,3.0,3.0
+9197584,Google Seattle Campus Lapel Pin,Google,Single Option Only,Campus Collection,1,1,1,1.0,3.0,3.0,3.0
+9196976,Google Chicago Campus Lapel Pin,Google,Single Option Only,Campus Collection,1,1,1,1.0,3.0,3.0,3.0
+9197566,Google PNW Campus Lapel Pin,Google,Single Option Only,Campus Collection,1,1,1,1.0,3.0,3.0,3.0
+9197567,Google PNW Campus Sticker,Google,Single Option Only,Campus Collection,2,2,2,2.0,2.0,1.0,1.0
+9197602,Google Kirkland Campus Sticker,Google,Single Option Only,Campus Collection,1,1,1,1.0,1.0,1.0,1.0

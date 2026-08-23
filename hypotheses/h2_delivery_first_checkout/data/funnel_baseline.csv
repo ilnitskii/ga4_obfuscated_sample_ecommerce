@@ -1,0 +1,3 @@
+step_order,event_name,user_count,dropoff_from_previous_users,conversion_from_previous_pct,conversion_from_session_start_pct
+3,begin_checkout,4110,16865,19.59,5.24
+4,purchase,1484,2626,36.11,1.89

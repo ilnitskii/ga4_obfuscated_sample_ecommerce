@@ -1,0 +1,30 @@
+acquisition_source,acquisition_medium,device_category,events,users,session_start_events,view_item_events,begin_checkout_events,purchase_events,session_start_to_view_event_ratio_pct,view_to_checkout_event_ratio_pct,checkout_to_purchase_event_ratio_pct,orders,purchased_units,revenue_usd,aov_usd,add_to_cart_events
+google,organic,mobile,187906,12139,13080,19439,1213,245,148.62,6.24,20.2,209,1459.0,17395.0,83.23,916
+(direct),(none),desktop,195788,13275,14315,19623,1206,252,137.08,6.15,20.9,220,862.0,15896.0,72.25,948
+google,organic,desktop,257688,17680,18939,25428,1389,260,134.26,5.46,18.72,223,941.0,14702.0,65.93,1115
+(data deleted),(data deleted),desktop,61082,3820,4311,6344,623,178,147.16,9.82,28.57,157,565.0,11095.0,70.67,458
+(direct),(none),mobile,133380,9115,9837,13153,814,178,133.71,6.19,21.87,153,641.0,10440.0,68.24,699
+shop.googlemerchandisestore.com,referral,desktop,73967,4903,5212,7675,629,140,147.26,8.2,22.26,123,555.0,9264.0,75.32,440
+<Other>,referral,desktop,82098,5795,5989,8172,555,115,136.45,6.79,20.72,100,583.0,8118.0,81.18,522
+(data deleted),(data deleted),mobile,43429,2686,3044,4855,470,118,159.49,9.68,25.11,101,557.0,7755.0,76.78,294
+<Other>,<Other>,desktop,119455,8570,8689,12013,733,142,138.26,6.1,19.37,122,396.0,6852.0,56.16,656
+shop.googlemerchandisestore.com,referral,mobile,47513,3378,3563,4912,389,98,137.86,7.92,25.19,87,345.0,5987.0,68.82,324
+<Other>,<Other>,mobile,79994,5773,5864,7804,467,102,133.08,5.98,21.84,84,327.0,5616.0,66.86,337
+<Other>,referral,mobile,56992,3982,4125,5694,361,85,138.04,6.34,23.55,68,251.0,3939.0,57.93,257
+google,cpc,desktop,35313,2557,2559,3589,185,34,140.25,5.15,18.38,31,136.0,1809.0,58.35,170
+<Other>,organic,desktop,22576,1680,1672,2267,115,20,135.59,5.07,17.39,17,71.0,1372.0,80.71,129
+<Other>,organic,mobile,15965,1134,1123,1636,83,17,145.68,5.07,20.48,16,51.0,1039.0,64.94,82
+google,cpc,mobile,24453,1767,1771,2399,111,27,135.46,4.63,24.32,21,56.0,1018.0,48.48,140
+shop.googlemerchandisestore.com,referral,tablet,3868,195,211,469,26,10,222.27,5.54,38.46,8,30.0,640.0,80.0,62
+google,organic,tablet,11140,701,744,1294,45,7,173.92,3.48,15.56,5,21.0,605.0,121.0,34
+(data deleted),(data deleted),tablet,2428,151,162,240,28,5,148.15,11.67,17.86,5,24.0,351.0,70.2,3
+(direct),(none),tablet,5619,473,499,468,34,8,93.79,7.26,23.53,7,16.0,314.0,44.86,14
+<Other>,referral,tablet,2994,216,223,280,12,2,125.56,4.29,16.67,2,8.0,208.0,104.0,19
+<Other>,<Other>,tablet,4674,317,326,483,31,6,148.16,6.42,19.35,6,9.0,191.0,31.83,42
+<Other>,(data deleted),desktop,1362,91,90,129,15,3,143.33,11.63,20.0,3,5.0,158.0,52.67,3
+<Other>,(data deleted),mobile,798,62,59,53,4,2,89.83,7.55,50.0,2,6.0,75.0,37.5,7
+google,cpc,tablet,1113,98,98,115,4,0,117.35,3.48,0.0,0,0.0,0.0,,2
+<Other>,organic,tablet,1014,73,72,93,3,0,129.17,3.23,0.0,0,0.0,0.0,,1
+(data deleted),referral,mobile,64,1,1,9,1,0,900.0,11.11,0.0,0,0.0,0.0,,0
+<Other>,(data deleted),tablet,34,7,7,3,0,0,42.86,0.0,,0,0.0,0.0,,0
+(data deleted),referral,desktop,5,1,0,0,0,0,,,,0,0.0,0.0,,0

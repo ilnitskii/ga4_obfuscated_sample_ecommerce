@@ -1,0 +1,3 @@
+segment,buyers,orders,revenue_usd,orders_per_buyer,revenue_per_buyer_usd
+one_time_buyers,1391,1391,100792.0,1.0,72.46010064701653
+repeat_buyers,141,379,24047.0,2.6879432624113475,170.54609929078015

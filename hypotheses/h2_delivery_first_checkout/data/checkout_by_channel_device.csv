@@ -1,0 +1,30 @@
+acquisition_source,acquisition_medium,device_category,begin_checkout_events,purchase_events,checkout_to_purchase_event_ratio_pct
+google,organic,desktop,1389,260,18.72
+google,organic,mobile,1213,245,20.2
+(direct),(none),desktop,1206,252,20.9
+(direct),(none),mobile,814,178,21.87
+<Other>,<Other>,desktop,733,142,19.37
+shop.googlemerchandisestore.com,referral,desktop,629,140,22.26
+(data deleted),(data deleted),desktop,623,178,28.57
+<Other>,referral,desktop,555,115,20.72
+(data deleted),(data deleted),mobile,470,118,25.11
+<Other>,<Other>,mobile,467,102,21.84
+shop.googlemerchandisestore.com,referral,mobile,389,98,25.19
+<Other>,referral,mobile,361,85,23.55
+google,cpc,desktop,185,34,18.38
+<Other>,organic,desktop,115,20,17.39
+google,cpc,mobile,111,27,24.32
+<Other>,organic,mobile,83,17,20.48
+google,organic,tablet,45,7,15.56
+(direct),(none),tablet,34,8,23.53
+<Other>,<Other>,tablet,31,6,19.35
+(data deleted),(data deleted),tablet,28,5,17.86
+shop.googlemerchandisestore.com,referral,tablet,26,10,38.46
+<Other>,(data deleted),desktop,15,3,20.0
+<Other>,referral,tablet,12,2,16.67
+<Other>,(data deleted),mobile,4,2,50.0
+google,cpc,tablet,4,0,0.0
+<Other>,organic,tablet,3,0,0.0
+(data deleted),referral,mobile,1,0,0.0
+<Other>,(data deleted),tablet,0,0,
+(data deleted),referral,desktop,0,0,
